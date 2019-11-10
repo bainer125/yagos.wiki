@@ -1,5 +1,3 @@
-# Ice Hockey Scoreboard
-
 For team specific values replace *team* with either *home* or *away*
 
 ## Static Text Values
