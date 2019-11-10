@@ -2,3 +2,7 @@ Welcome to the yagos wiki! Yagos is a web-based graphic overlay system for video
 
 ## Guides
 [[Creating New Graphics]]
+
+## Class Libraries
+[[Ice Hockey Scoreboard]]
+[[Ice Hockey Scoreboard]]
