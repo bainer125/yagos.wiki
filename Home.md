@@ -5,7 +5,7 @@ Welcome to the yagos wiki! Yagos is a web-based graphic overlay system for video
 
 ## Class Libraries
 [[Ice Hockey Scoreboard|Ice Hockey Scoreboard Library]]
-[[Soccer Scoreboard]]
-[[Football Scoreboard]]
-[[Basketball Scoreboard]]
-[[Baseball Scoreboard]]
+[[Soccer Scoreboard|Soccer Scoreboard Library]]
+[[Football Scoreboard|Football Scoreboard Library]]
+[[Basketball Scoreboard|Basketball Scoreboard Library]]
+[[Baseball Scoreboard|Baseball Scoreboard Library]]
