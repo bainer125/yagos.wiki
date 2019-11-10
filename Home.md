@@ -1,4 +1,8 @@
-Welcome to the YAGOS wiki! **YAGOS** is a web-based graphic overlay system for video broadcasts. The purpose of YAGOS is to separate the graphic design from the programming when creating interactive and animated graphic overlays. YAGOS is a Node.js web application that runs on all modern operating systems.
+Welcome to the YAGOS wiki! **YAGOS** is a web-based graphic overlay system for video broadcasts that runs on all modern operating systems.
+
+## Purpose
+
+The goal of YAGOS is to separate the graphic design from the programming when creating interactive and animated graphic overlays.
 
 ## Guides
 [[Creating New Graphics]]
