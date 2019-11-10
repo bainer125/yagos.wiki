@@ -10,3 +10,5 @@ Welcome to the yagos wiki! **yagos** is a web-based graphic overlay system for v
 * [[Football Scoreboard|Football Scoreboard Library]]
 * [[Basketball Scoreboard|Basketball Scoreboard Library]]
 * [[Baseball Scoreboard|Baseball Scoreboard Library]]
+
+## Developers
