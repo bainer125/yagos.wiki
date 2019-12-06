@@ -16,3 +16,4 @@ The goal of YAGOS is to separate the graphic design from the programming when cr
 * [[Baseball Scoreboard|Baseball Scoreboard Library]]
 
 ## For Developers
+Check out the [[developer notes|Developer Notes]] for info on best practices and tips.
